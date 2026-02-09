@@ -1,0 +1,10 @@
+<h1>Excluir Produto</h1>
+
+<p>Deseja excluir "{{ object.nome }}"?</p>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Confirmar</button>
+</form>
+
+<a href="{% url 'lista_produtos' %}">Cancelar</a>
